@@ -21,5 +21,4 @@ jobs:
       - name: Test CLI on Linux
         run: |
           python3 --version
-          ls -la
-          python3 *.py --help
+          python3 size.py README.md
